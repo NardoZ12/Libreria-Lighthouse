@@ -11,6 +11,7 @@ import {
 import { getFeaturedBooks, getBestsellers, getNewArrivals, categories } from '@/lib/books'
 import BookCard from '@/components/BookCard'
 import BookCover from '@/components/BookCover'
+import HomeHero from '@/components/HomeHero'
 
 const categoryIcons: Record<string, React.ElementType> = {
   literatura: BookOpen,
@@ -153,35 +154,9 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right: Book showcase */}
-            <div className="hidden lg:flex justify-center items-center relative h-[420px]">
-              {/* Glow */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-72 h-72 bg-[#C8923A]/15 rounded-full blur-3xl" />
-              </div>
-
-              {featured.slice(0, 3).map((book, i) => {
-                const transforms = [
-                  'rotate-[-8deg] translate-x-[-50px] translate-y-[20px] scale-[0.88] opacity-80',
-                  'rotate-[4deg] translate-x-[30px] translate-y-[-10px] scale-[0.94] opacity-90',
-                  'rotate-[-2deg] translate-x-[-10px] translate-y-[0px] scale-[1]',
-                ]
-                const zIndexes = ['z-10', 'z-20', 'z-30']
-                return (
-                  <div
-                    key={book.id}
-                    className={`absolute transform ${transforms[i]} ${zIndexes[i]} transition-all duration-300`}
-                  >
-                    <BookCover
-                      title={book.title}
-                      author={book.author}
-                      coverColors={book.coverColors}
-                      category={book.category}
-                      size="xl"
-                    />
-                  </div>
-                )
-              })}
+            {/* Right: Book showcase slider */}
+            <div className="hidden lg:block relative">
+              <HomeHero />
             </div>
           </div>
         </div>

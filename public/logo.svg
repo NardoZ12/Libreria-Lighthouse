@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" fill="none">
+  <!-- Book frame: orange left bar + navy top + navy right border -->
+  <rect x="8" y="10" width="7" height="108" fill="#F97316"/>
+  <rect x="15" y="10" width="248" height="5" fill="#0C1F3F"/>
+  <rect x="258" y="10" width="5" height="100" fill="#0C1F3F"/>
+
+  <!-- "Lighthouse" in orange italic serif -->
+  <text x="24" y="75" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-style="italic" font-weight="bold" fill="#F97316">Lighthouse</text>
+
+  <!-- "LIBRERIA CAFE" in navy bold -->
+  <text x="26" y="102" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="bold" fill="#0C1F3F" letter-spacing="4">LIBRERIA CAFE</text>
+
+  <!-- LIGHTHOUSE SILHOUETTE -->
+  <!-- Base/ground -->
+  <rect x="305" y="115" width="44" height="6" rx="2" fill="#0C1F3F"/>
+  <!-- Tower body (trapezoid) -->
+  <path d="M315 115 L320 45 L334 45 L339 115 Z" fill="#0C1F3F"/>
+  <!-- Balcony/gallery deck -->
+  <rect x="313" y="42" width="28" height="5" rx="1" fill="#0C1F3F"/>
+  <!-- Lantern room -->
+  <rect x="317" y="28" width="20" height="16" rx="1" fill="#0C1F3F"/>
+  <!-- Lantern room windows (light) -->
+  <rect x="320" y="31" width="6" height="10" rx="1" fill="#FCD34D"/>
+  <rect x="328" y="31" width="6" height="10" rx="1" fill="#FCD34D"/>
+  <!-- Cap/dome -->
+  <path d="M315 28 L327 18 L339 28 Z" fill="#0C1F3F"/>
+  <!-- Antenna/pole -->
+  <line x1="327" y1="18" x2="327" y2="12" stroke="#0C1F3F" stroke-width="2.5"/>
+
+  <!-- LIGHT BEAMS (from right side of lantern room) -->
+  <path d="M339 30 L415 8 L410 20 Z" fill="#FCD34D" opacity="0.90"/>
+  <path d="M339 33 L418 25 L413 36 Z" fill="#FCD34D" opacity="0.80"/>
+  <path d="M339 36 L412 45 L407 34 Z" fill="#FCD34D" opacity="0.70"/>
+
+  <!-- WAVES at bottom -->
+  <!-- Navy wave -->
+  <path d="M270 128 Q295 118 320 128 Q345 138 370 128 Q390 121 415 128" stroke="#0C1F3F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Orange wave -->
+  <path d="M258 138 Q285 128 312 138 Q339 148 366 138 Q388 131 415 138" stroke="#F97316" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

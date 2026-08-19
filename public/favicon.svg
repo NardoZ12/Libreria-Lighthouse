@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="6" fill="#0C1F3F"/>
+  <!-- Tower -->
+  <path d="M13 29 L14.5 12 L17.5 12 L19 29 Z" fill="white"/>
+  <!-- Balcony -->
+  <rect x="12" y="11" width="8" height="2" rx="0.5" fill="white"/>
+  <!-- Lantern room -->
+  <rect x="13.5" y="6" width="5" height="5" rx="0.5" fill="white"/>
+  <!-- Light in lantern -->
+  <rect x="14.5" y="7" width="3" height="3" rx="0.3" fill="#FCD34D"/>
+  <!-- Cap -->
+  <path d="M13 6 L16 3 L19 6 Z" fill="white"/>
+  <!-- Light beams -->
+  <path d="M19 8 L30 4 L29 9 Z" fill="#F97316" opacity="0.9"/>
+  <path d="M19 9.5 L30 9 L29 13 Z" fill="#F97316" opacity="0.75"/>
+  <!-- Base -->
+  <rect x="11" y="29" width="10" height="2" rx="1" fill="white"/>
+  <!-- Wave orange -->
+  <path d="M2 26 Q8 23 14 26 Q20 29 26 26 Q28 25 30 26" stroke="#F97316" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>

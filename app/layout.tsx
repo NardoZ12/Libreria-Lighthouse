@@ -25,6 +25,11 @@ export const metadata: Metadata = {
   description:
     'Descubre más de 10.000 títulos en todos los géneros. Literatura, ciencia, historia, negocios y mucho más. Envío rápido y devoluciones fáciles.',
   keywords: 'librería online, comprar libros, libros en español, novelas, ciencia',
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

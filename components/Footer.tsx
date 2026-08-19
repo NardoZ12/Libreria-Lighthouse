@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { BookOpen, MapPin, Phone, Mail, Instagram, Facebook, Youtube } from 'lucide-react'
+import { MapPin, Phone, Mail, Instagram, Facebook, Youtube } from 'lucide-react'
 
 export default function Footer() {
   return (
@@ -15,18 +15,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 bg-[#F97316] rounded-lg flex items-center justify-center">
-                <BookOpen size={20} className="text-white" />
-              </div>
-              <div>
-                <span className="font-serif font-bold text-xl text-white">
-                  Light<span className="text-[#F97316]">house</span>
-                </span>
-                <span className="block text-[10px] text-gray-400 tracking-widest uppercase -mt-0.5">
-                  Librería Cristiana
-                </span>
-              </div>
+            <div className="mb-4">
+              <img
+                src="/logo-white.svg"
+                alt="Lighthouse Librería Cafe"
+                className="h-14 w-auto"
+              />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
               Tu librería cristiana de confianza desde 2019. Biblias, devocionales, teología y literatura cristiana para toda la familia.

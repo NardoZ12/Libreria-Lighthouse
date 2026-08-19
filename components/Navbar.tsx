@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { Search, ShoppingCart, Menu, X, BookOpen, ChevronDown } from 'lucide-react'
+import { Search, ShoppingCart, Menu, X, ChevronDown } from 'lucide-react'
 import { useCart } from '@/context/CartContext'
 import AuthMenu from '@/components/AuthMenu'
 
@@ -76,18 +76,12 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between h-16 lg:h-18">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2 flex-shrink-0">
-              <div className="w-8 h-8 bg-navy rounded-lg flex items-center justify-center">
-                <BookOpen size={18} className="text-gold" />
-              </div>
-              <div className="leading-tight">
-                <span className="font-serif font-bold text-navy text-lg leading-none">
-                  Light<span className="text-gold">house</span>
-                </span>
-                <span className="block text-[10px] text-gray-400 tracking-widest uppercase -mt-0.5">
-                  Librería
-                </span>
-              </div>
+            <Link href="/" className="flex-shrink-0">
+              <img
+                src="/logo.svg"
+                alt="Lighthouse Librería Cafe"
+                className="h-10 w-auto"
+              />
             </Link>
 
             {/* Desktop Nav */}

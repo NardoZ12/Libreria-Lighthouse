@@ -22,17 +22,17 @@ export default function ContactoPage() {
     {
       icon: MapPin,
       title: 'Dirección',
-      lines: ['Calle Mayor 42', '28013 Madrid, España'],
+      lines: ['Plaza Virginia, Av. Juan XVIII,', 'Esq. Alcibiades Vallejo local no. 7, Higuey 2300'],
     },
     {
       icon: Phone,
       title: 'Teléfono',
-      lines: ['+34 912 345 678', 'Lun–Vie: 9:00–20:00'],
+      lines: ['809 990 3836', 'Lun–Vie: 9:00–20:00'],
     },
     {
       icon: Mail,
       title: 'Email',
-      lines: ['hola@librerialighthouse.es', 'Respondemos en 24h'],
+      lines: ['info@librerialighthouse.com', 'Respondemos en 24h'],
     },
     {
       icon: Clock,
@@ -185,7 +185,7 @@ export default function ContactoPage() {
                 />
                 <div className="relative text-center">
                   <MapPin size={32} className="text-[#F97316] mx-auto mb-2" />
-                  <p className="text-sm font-medium text-gray-700">Calle Mayor 42, Madrid</p>
+                  <p className="text-sm font-medium text-gray-700">Plaza Virginia, Av. Juan XVIII, Higuey 2300</p>
                   <a
                     href="https://maps.google.com"
                     target="_blank"
@@ -200,7 +200,7 @@ export default function ContactoPage() {
 
             {/* WhatsApp */}
             <a
-              href="https://wa.me/34912345678"
+              href="https://wa.me/18099903836"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white rounded-2xl p-4 transition-colors"

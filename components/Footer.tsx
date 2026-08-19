@@ -98,18 +98,18 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex gap-3 text-sm text-gray-400">
                 <MapPin size={16} className="text-[#F97316] flex-shrink-0 mt-0.5" />
-                <span>Av. Winston Churchill, Santo Domingo, República Dominicana</span>
+                <span>Plaza Virginia, Av. Juan XVIII, Esq. Alcibiades Vallejo local no. 7, Higuey 2300</span>
               </li>
               <li className="flex gap-3 text-sm">
                 <Phone size={16} className="text-[#F97316] flex-shrink-0 mt-0.5" />
-                <a href="tel:+18095551234" className="text-gray-400 hover:text-white transition-colors">
-                  +1 (809) 555-1234
+                <a href="tel:8099903836" className="text-gray-400 hover:text-white transition-colors">
+                  809 990 3836
                 </a>
               </li>
               <li className="flex gap-3 text-sm">
                 <Mail size={16} className="text-[#F97316] flex-shrink-0 mt-0.5" />
-                <a href="mailto:hola@librerialighthouse.do" className="text-gray-400 hover:text-white transition-colors">
-                  hola@librerialighthouse.do
+                <a href="mailto:info@librerialighthouse.com" className="text-gray-400 hover:text-white transition-colors">
+                  info@librerialighthouse.com
                 </a>
               </li>
             </ul>
